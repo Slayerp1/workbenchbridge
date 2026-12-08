@@ -218,6 +218,7 @@ Name:  workbenchbridge
 - 安全问题不要开公开 issue，见 [SECURITY.md](SECURITY.md)。
 - 新手任务带 `good first issue` 标签。
 - 连接器需求使用 connector request 模板。
+- 维护者与响应时效：[MAINTAINERS.md](MAINTAINERS.md)。
 
 ---
 
