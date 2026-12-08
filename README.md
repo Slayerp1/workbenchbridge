@@ -4,6 +4,8 @@
 
 让 AI 工作台真正落地企业的中立上下文桥。
 
+**Start here:** [5-minute quickstart](docs/en/quickstart.md) · [Architecture](docs/02-architecture/architecture-overview.md) · [Security and threat model](docs/03-security/threat-model.md) · [Good first issues](https://github.com/agentshow/workbenchbridge/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) · [Discussions](https://github.com/agentshow/workbenchbridge/discussions)
+
 ![WorkbenchBridge](docs/assets/social-preview.png)
 
 [![CI](https://github.com/agentshow/workbenchbridge/actions/workflows/ci.yml/badge.svg)](https://github.com/agentshow/workbenchbridge/actions/workflows/ci.yml)
@@ -12,6 +14,12 @@
 [![MCP](https://img.shields.io/badge/MCP-2025--06--18-6f42c1.svg)](docs/07-reference/mcp-tools.md)
 
 > AI workbenches are easy to demo in a boardroom and hard to deploy in a real enterprise. WorkbenchBridge is the layer between the two: one governed MCP endpoint, one enterprise-owned semantic contract, one policy and audit boundary, and many source connectors.
+
+**Who it is for**
+
+- Enterprise AI platform teams deploying workbenches into regulated environments.
+- AI workbench vendors that need a reusable enterprise deployment layer.
+- Architects and security teams that want one governed MCP boundary instead of N direct integrations.
 
 **Status: 0.1 MVP.** The bridge is runnable and tested, but it is not yet a production-certified product. Read [Production checklist](docs/04-deployment/production-checklist.md) before using it with real data.
 
@@ -247,6 +255,14 @@ Read [LICENSING.md](LICENSING.md) for the exact boundary and [TRADEMARK.md](TRAD
 - No HA, horizontal scaling, policy UI, admin console or connector marketplace yet.
 - The 4-tool surface is intentionally narrow; the 9-tool design in the older research report is a roadmap, not the current API.
 - Private bridge does not mean zero data egress: a SaaS workbench still receives the assembled context package. See [Private deployment](docs/03-security/private-deployment.md).
+
+---
+
+## Community
+
+- Ask architecture and deployment questions in [Discussions](https://github.com/agentshow/workbenchbridge/discussions).
+- Pick up a scoped task from [good first issues](https://github.com/agentshow/workbenchbridge/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
+- Follow changes in [Releases](https://github.com/agentshow/workbenchbridge/releases) and the [CHANGELOG](CHANGELOG.md).
 
 ---
 
