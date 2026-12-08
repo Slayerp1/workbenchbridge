@@ -263,6 +263,7 @@ Read [LICENSING.md](LICENSING.md) for the exact boundary and [TRADEMARK.md](TRAD
 - Ask architecture and deployment questions in [Discussions](https://github.com/agentshow/workbenchbridge/discussions).
 - Pick up a scoped task from [good first issues](https://github.com/agentshow/workbenchbridge/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
 - Follow changes in [Releases](https://github.com/agentshow/workbenchbridge/releases) and the [CHANGELOG](CHANGELOG.md).
+- Maintainer and response targets: [MAINTAINERS.md](MAINTAINERS.md).
 
 ---
 
