@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.env
+
+# Runtime data
+examples/demo/data/*.db
+examples/demo/data/*.db-*
+audit.db
+runtime/
+*.log
+
+# Editors / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local secrets
+*.local.json
+secrets/

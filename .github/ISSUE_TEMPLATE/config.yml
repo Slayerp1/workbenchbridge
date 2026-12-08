@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://github.com/agentshow/workbenchbridge/tree/main/docs
+    about: Read the product, architecture, security and deployment docs first.
+  - name: Discussions
+    url: https://github.com/agentshow/workbenchbridge/discussions
+    about: Ask usage questions or propose product direction here.

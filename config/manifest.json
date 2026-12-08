@@ -1,0 +1,82 @@
+{
+  "version": "0.1",
+  "owner": "Enterprise Data Governance",
+  "metrics": {
+    "net_revenue": {
+      "name": "净收入",
+      "description": "已确认订单的收款金额扣除退款后的净额。",
+      "unit": "CNY",
+      "owner": "Finance / Revenue Accounting",
+      "version": "1.0",
+      "sensitivity": "internal",
+      "sql": "SELECT c.region AS region, ROUND(SUM(p.amount - p.refund), 2) AS net_revenue, COUNT(DISTINCT p.order_id) AS orders FROM crm.customers c JOIN erp.orders o ON o.customer_id = c.customer_id JOIN finance.payments p ON p.order_id = o.order_id WHERE o.order_date >= :start AND o.order_date < :end AND o.status = 'confirmed' /*REGION_FILTER*/ GROUP BY c.region ORDER BY c.region",
+      "region_column": "c.region",
+      "dimensions": {
+        "region": "c.region"
+      },
+      "periods": {
+        "2026Q4": {
+          "start": "2026-10-01",
+          "end": "2027-01-01"
+        }
+      },
+      "default_period": "2026Q4",
+      "sources": [
+        "crm.customers",
+        "erp.orders",
+        "finance.payments"
+      ],
+      "definition": {
+        "formula": "SUM(payment.amount - payment.refund) for confirmed orders",
+        "time_basis": "order confirmation date",
+        "excludes": [
+          "cancelled orders",
+          "internal transactions",
+          "test orders",
+          "tax"
+        ],
+        "region_basis": "customer contract region",
+        "currency": "CNY"
+      }
+    }
+  },
+  "entities": {
+    "customer": {
+      "name": "客户",
+      "connector": "crm",
+      "table": "customers",
+      "id_column": "customer_id",
+      "region_column": "region",
+      "sensitivity": "internal",
+      "mask_fields": [
+        "email",
+        "phone"
+      ],
+      "fields": [
+        "customer_id",
+        "name",
+        "region",
+        "segment",
+        "owner",
+        "email",
+        "phone"
+      ],
+      "related": [
+        {
+          "name": "recent_orders",
+          "connector": "erp",
+          "table": "orders",
+          "foreign_key": "customer_id",
+          "columns": [
+            "order_id",
+            "order_date",
+            "amount",
+            "status"
+          ],
+          "order_by": "order_date DESC",
+          "limit": 5
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+name: Connector request
+description: Request a source-system connector or an MCP server adapter.
+title: "[connector] "
+labels: ["connector", "status:needs-triage"]
+body:
+  - type: input
+    id: system
+    attributes:
+      label: Source system
+      description: Product name, vendor, version and deployment type (cloud/on-prem).
+    validations:
+      required: true
+  - type: textarea
+    id: access
+    attributes:
+      label: Available access
+      description: REST/SQL/gRPC/MCP? Auth model? Read-only replica? Rate limits? On-prem or SaaS?
+    validations:
+      required: true
+  - type: textarea
+    id: data
+    attributes:
+      label: Data and semantics
+      description: Which entities, metrics and joins matter? Which fields are sensitive?
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options:
+        - P0 - blocking a real deployment
+        - P1 - important but not blocking
+        - P2 - nice to have
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I can provide a redacted schema or sample response.
+          required: false
+        - label: The connector can be implemented without embedding vendor-specific logic in the core.
+          required: true

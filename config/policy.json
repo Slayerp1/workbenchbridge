@@ -1,0 +1,28 @@
+{
+  "roles": {
+    "sales": {
+      "regions": ["east"],
+      "clearance": "internal",
+      "mask_fields": ["email", "phone"],
+      "max_rows": 50,
+      "deny_metrics": [],
+      "deny_entities": []
+    },
+    "finance": {
+      "regions": ["*"],
+      "clearance": "confidential",
+      "mask_fields": [],
+      "max_rows": 200,
+      "deny_metrics": [],
+      "deny_entities": []
+    },
+    "intern": {
+      "regions": ["east"],
+      "clearance": "public",
+      "mask_fields": ["email", "phone"],
+      "max_rows": 20,
+      "deny_metrics": ["net_revenue"],
+      "deny_entities": ["customer"]
+    }
+  }
+}

@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "workbenchbridge"
+version = "0.1.0"
+description = "A vendor-neutral context bridge for AI workbench deployment."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "Apache-2.0"}
+authors = [{name = "WorkbenchBridge Contributors"}]
+keywords = ["mcp", "ai", "enterprise", "context", "semantic-layer", "self-hosted"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: Apache Software License",
+  "Operating System :: OS Independent",
+]
+
+[project.scripts]
+workbenchbridge = "workbenchbridge.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/agentshow/workbenchbridge"
+Documentation = "https://github.com/agentshow/workbenchbridge/tree/main/docs"
+"Source Code" = "https://github.com/agentshow/workbenchbridge"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

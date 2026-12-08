@@ -1,0 +1,12 @@
+services:
+  workbenchbridge:
+    build: .
+    ports:
+      - "8787:8787"
+    volumes:
+      - ./config:/app/config:ro
+      - ./examples:/app/examples:ro
+      - ./runtime:/app/runtime
+    environment:
+      WORKBENCHBRIDGE_TOKEN: demo-finance-token
+    restart: unless-stopped

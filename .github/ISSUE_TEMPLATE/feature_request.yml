@@ -1,0 +1,47 @@
+name: Feature request
+description: Propose a capability that improves enterprise deployment or governance.
+title: "[feature] "
+labels: ["enhancement", "status:needs-triage"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What enterprise deployment or governance problem does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the smallest useful version. Note whether it belongs in the open core or a commercial module.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - MCP protocol / host compatibility
+        - Manifest / semantic contract
+        - Policy / masking
+        - Audit / evidence
+        - Connector / federation
+        - Deployment / private化
+        - Documentation / developer experience
+        - Other
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues and discussions.
+          required: true
+        - label: This request does not require a specific AI workbench vendor to be privileged.
+          required: true

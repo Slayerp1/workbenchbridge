@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "workbenchbridge": {
+      "command": "python",
+      "args": [
+        "-m",
+        "workbenchbridge",
+        "--config",
+        "D:\\path\\to\\workbenchbridge\\config\\config.json",
+        "stdio"
+      ],
+      "env": {
+        "WORKBENCHBRIDGE_TOKEN": "demo-finance-token",
+        "PYTHONPATH": "D:\\path\\to\\workbenchbridge\\src"
+      }
+    }
+  }
+}

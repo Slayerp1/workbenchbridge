@@ -1,0 +1,33 @@
+{
+  "server": {
+    "host": "127.0.0.1",
+    "port": 8787
+  },
+  "admin_token": "demo-admin-token",
+  "manifest": "manifest.json",
+  "policy": "policy.json",
+  "users": "users.json",
+  "audit_db": "../runtime/audit.db",
+  "connectors": [
+    {
+      "name": "crm",
+      "type": "sqlite",
+      "path": "../examples/demo/data/crm.db"
+    },
+    {
+      "name": "erp",
+      "type": "sqlite",
+      "path": "../examples/demo/data/erp.db"
+    },
+    {
+      "name": "finance",
+      "type": "sqlite",
+      "path": "../examples/demo/data/finance.db"
+    },
+    {
+      "name": "knowledge",
+      "type": "sqlite",
+      "path": "../examples/demo/data/knowledge.db"
+    }
+  ]
+}

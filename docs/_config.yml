@@ -1,0 +1,12 @@
+title: WorkbenchBridge
+description: The vendor-neutral context bridge for AI workbench deployment.
+remote_theme: just-the-docs/just-the-docs@v0.10.0
+plugins:
+  - jekyll-remote-theme
+color_scheme: light
+search_enabled: true
+heading_anchors: true
+aux_links:
+  - ["GitHub", "https://github.com/agentshow/workbenchbridge"]
+  - ["English docs", "https://github.com/agentshow/workbenchbridge/tree/main/docs/en"]
+footer_content: "WorkbenchBridge 智台桥 · Apache-2.0 · Copyright 2026 Forrest Yue and contributors"

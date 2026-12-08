@@ -1,0 +1,24 @@
+{
+  "users": [
+    {
+      "id": "u-sales",
+      "name": "Sales Demo",
+      "role": "sales",
+      "token": "demo-sales-token",
+      "regions": ["east"]
+    },
+    {
+      "id": "u-finance",
+      "name": "Finance Demo",
+      "role": "finance",
+      "token": "demo-finance-token"
+    },
+    {
+      "id": "u-intern",
+      "name": "Intern Demo",
+      "role": "intern",
+      "token": "demo-intern-token",
+      "regions": ["east"]
+    }
+  ]
+}
