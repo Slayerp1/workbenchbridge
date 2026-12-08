@@ -2,6 +2,8 @@
 
 **让 AI 工作台真正落地企业的中立上下文桥。**
 
+**快速入口：** [5 分钟快速开始](docs/04-deployment/quickstart.md) · [架构总览](docs/02-architecture/architecture-overview.md) · [安全与威胁模型](docs/03-security/threat-model.md) · [适合新手的任务](https://github.com/agentshow/workbenchbridge/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) · [讨论区](https://github.com/agentshow/workbenchbridge/discussions)
+
 ![WorkbenchBridge](docs/assets/social-preview.png)
 
 [![CI](https://github.com/agentshow/workbenchbridge/actions/workflows/ci.yml/badge.svg)](https://github.com/agentshow/workbenchbridge/actions/workflows/ci.yml)
