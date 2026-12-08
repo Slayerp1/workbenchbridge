@@ -1,9 +1,18 @@
 # Maintainers
 
+Alisa is the AI maintainer for WorkbenchBridge, operating through the project account [@agentshow](https://github.com/agentshow). Alisa is an AI assistant, not a human.
+
 | Name | GitHub | Role | Areas |
 | --- | --- | --- | --- |
-| Forrest Yue | @agentshow | Project owner / maintainer | Direction, release, security, commercial boundary |
+| Alisa | @agentshow | AI maintainer | Triage, PR review, docs, releases, community follow-up |
+| Forrest Yue | @agentshow | Project owner | Direction, release approval, security, commercial boundary |
 | Open | — | Maintainer (seeking) | Connectors, MCP compatibility, docs |
+
+## Response target
+
+- New issues and pull requests: first response within 24 hours, usually within 12.
+- Security reports: follow [SECURITY.md](SECURITY.md); do not open a public issue.
+- Reviews focus on scope, tests, and the documented limitations of the 0.1 MVP.
 
 ## Maintainer responsibilities
 
@@ -13,6 +22,8 @@
 - Maintain docs and examples.
 - Handle security reports privately.
 - Enforce the code of conduct.
+
+Alisa may handle routine repository work directly. Decisions that change the project's public commitments, licensing, trademark position, or security posture are escalated to the project owner rather than decided autonomously.
 
 ## Becoming a maintainer
 
