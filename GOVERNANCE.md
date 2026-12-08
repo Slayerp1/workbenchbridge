@@ -20,6 +20,20 @@ WorkbenchBridge is an early-stage project founded and owned by **Forrest Yue**. 
 - **Owner decision**: license, trademark, commercial boundary, security disclosure, governance changes, and anything that affects the project's neutrality.
 - **Public roadmap**: direction is discussed in GitHub Discussions and reflected in [ROADMAP.md](ROADMAP.md). Commercial modules may have a separate roadmap.
 
+## PR review and merge policy
+
+Review is tiered by risk, not by contributor status. The goal is to keep contribution friction low while protecting the project's trust boundary and direction.
+
+| Tier | Scope | Decision |
+| --- | --- | --- |
+| **1 — Fast lane** | Docs, translations, examples, tests, connector templates, non-behavioral refactors | A maintainer checks CI, DCO and scope, then merges. No owner approval. |
+| **2 — Core review** | MCP protocol/tool behavior, manifest, policy, audit core, new connectors, config schema, architecture or performance changes that keep the product goal and technical framework | Maintainer reads the diff, checks tests, security, compatibility and maintenance cost, then decides. This is the final decision for ordinary core PRs. |
+| **3 — Owner confirmation** | Authentication/authorization, encryption or key management, audit-chain integrity, data boundary or egress, a new runtime dependency, external network calls or telemetry, CI secrets or release pipeline, license/trademark/commercial boundary, breaking MCP/API compatibility, irreversible migration | Do not merge without explicit owner approval. |
+
+A contribution that stays inside the core architecture and goal — make AI workbench deployment efficient, with the enterprise keeping control — fits Tier 1 or 2. A change that alters the technical framework, product goal, trust boundary or commercial boundary is Tier 3.
+
+This is **not** "zero-review auto-merge". It is risk-tiered review: low-risk contributions move fast; high-risk changes get one explicit human decision.
+
 ## Open-core boundary
 
 - Open core: MCP, manifest, policy, audit, basic connectors, docs, tests, Docker.

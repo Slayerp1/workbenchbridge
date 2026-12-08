@@ -37,6 +37,16 @@ git commit -s -m "your message"
 
 The sign-off means you have the right to submit the contribution under the project license. The open core does not require a CLA.
 
+### Review tiers
+
+We review by risk, so small contributions are not blocked by process:
+
+- **Fast lane:** docs, translations, examples, tests, connector templates, non-behavioral refactors. A maintainer checks CI, DCO and scope, then merges.
+- **Core review:** MCP behavior, manifest, policy, audit core, new connectors, config schema, architecture/performance changes that do not change the product goal. A maintainer reads the diff, checks tests/security/compatibility/maintenance cost, then decides.
+- **Owner confirmation:** authentication/authorization, encryption, audit-chain integrity, data boundary/egress, a new runtime dependency, external network calls/telemetry, CI secrets/release pipeline, license/trademark/commercial boundary, breaking MCP/API compatibility, irreversible migration. Do not expect these to merge without an explicit owner decision.
+
+If your change stays within the core architecture and goal — make AI workbench deployment efficient while the enterprise keeps control — it should fit the fast lane or core review. See [GOVERNANCE.md](GOVERNANCE.md) for the full policy.
+
 ## Code style
 
 - Python 3.11+; standard library first.
