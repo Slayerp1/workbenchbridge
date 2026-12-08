@@ -6,3 +6,6 @@ contact_links:
   - name: Discussions
     url: https://github.com/agentshow/workbenchbridge/discussions
     about: Ask usage questions or propose product direction here.
+  - name: Good first issues
+    url: https://github.com/agentshow/workbenchbridge/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22
+    about: Pick a scoped task if you want to contribute code, docs or examples.
