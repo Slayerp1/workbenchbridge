@@ -19,6 +19,33 @@ nav_order: 2
 
 生产建议 HTTP + TLS + API 网关；桌面/本地开发可用 stdio。
 
+## 兼容性矩阵
+
+只有实际跑过、留有记录的配置才标“已验证”；其余都是“示例，未验证”——按 MCP 规范应该能用，但没人确认过。Host 版本更新很快，日期比版本号更能说明结果有多新。
+
+| Host | 传输 | 验证版本 / 日期 | 状态 | 说明 |
+| --- | --- | --- | --- | --- |
+| 通用 MCP HTTP 客户端 | HTTP `POST /mcp` | `c19bd5c`，Python 3.12.10，Windows 11，2026-12-09 | 已验证（协议冒烟） | 用 `curl` 走完 `GET /health`、`initialize`、`tools/list`（4 个工具）、实习生 `query_metric` 返回 `-32002`。未接真实 Host。配置：[`generic-http.json`](../../examples/hosts/generic-http.json) |
+| 通用 MCP stdio 客户端 | stdio | `c19bd5c`，Python 3.12.10，Windows 11，2026-12-09 | 已验证（协议冒烟） | 通过 stdin 发送 `tools/list`，stdout 返回一行 JSON-RPC 结果。未接真实 Host。配置：[`generic-stdio.json`](../../examples/hosts/generic-stdio.json) |
+| Claude Desktop | stdio | — | 示例，未验证 | 见下方 [Claude Desktop](#claude-desktop) |
+| Cursor | HTTP / stdio | — | 示例，未验证 | 见下方 [Cursor](#cursor) |
+| VS Code（MCP 扩展） | HTTP / stdio | — | 示例，未验证 | 见下方 [VS Code](#vs-codemcp-扩展) |
+| 豆包工作 / WorkBuddy / 千问办公 | 取决于厂商 | — | 示例，未验证 | 只有支持远程或自定义 MCP 时才能直连，见下方说明 |
+
+另外，MCP 请求处理（`initialize`、`tools/list`、`tools/call`、拒绝和未知 token）由 `tests/test_mcp.py` 在进程内覆盖，每次 CI 都会跑。但这只测协议处理，不测任何 Host。
+
+### 提交新的验证结果
+
+在真实 Host 里跑通后，开一个 issue 或 PR 更新上表，至少写明：
+
+1. Host 名称和版本，操作系统，传输方式（HTTP 或 stdio）；
+2. WorkbenchBridge 的 commit 和 Python 版本；
+3. 用的配置（去掉真实 token，demo token 可以保留）；
+4. 跑过的[验证清单](#验证清单)条目，以及失败项的现象；
+5. 日期。
+
+没有记录的结果不要标“已验证”。结果过时了（Host 大版本升级后没人复测），就改回“示例，未验证”，或者在说明里写清楚。
+
 ## 通用 HTTP 配置
 
 ```text
