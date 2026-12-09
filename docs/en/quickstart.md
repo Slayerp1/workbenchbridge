@@ -76,6 +76,10 @@ For a desktop host that launches MCP servers over stdio:
 
 A workbench connection is not a trust boundary: the bridge still authenticates the user and enforces policy on every call.
 
+## Something went wrong?
+
+See [Troubleshooting](troubleshooting.md) for missing modules, busy ports, missing demo databases, Windows execution policy, `Unauthorized` vs `Policy denied`, a silent stdio server, and a broken audit chain.
+
 ## Before real data
 
 Read the [production checklist](../04-deployment/production-checklist.md). The SQLite connector is a demo; production needs read-only credentials, pooling, timeouts, rate limits and query pushdown.

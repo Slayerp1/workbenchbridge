@@ -4,7 +4,7 @@
 
 让 AI 工作台真正落地企业的中立上下文桥。
 
-**Start here:** [5-minute quickstart](docs/en/quickstart.md) · [Architecture](docs/02-architecture/architecture-overview.md) · [Security and threat model](docs/03-security/threat-model.md) · [Good first issues](https://github.com/agentshow/workbenchbridge/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) · [Discussions](https://github.com/agentshow/workbenchbridge/discussions)
+**Start here:** [5-minute quickstart](docs/en/quickstart.md) · [Troubleshooting](docs/en/troubleshooting.md) · [Architecture](docs/02-architecture/architecture-overview.md) · [Security and threat model](docs/03-security/threat-model.md) · [Good first issues](https://github.com/agentshow/workbenchbridge/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) · [Discussions](https://github.com/agentshow/workbenchbridge/discussions)
 
 ![WorkbenchBridge](docs/assets/social-preview.png)
 
@@ -217,6 +217,7 @@ Start here:
 - [Security and threat model](docs/03-security/threat-model.md)
 - [Private deployment and data boundary](docs/03-security/private-deployment.md)
 - [Quick start](docs/en/quickstart.md) / [中文快速开始](docs/04-deployment/quickstart.md)
+- [Troubleshooting](docs/en/troubleshooting.md)
 - [Production checklist](docs/04-deployment/production-checklist.md)
 - [Open-source governance](docs/05-open-source/governance.md)
 - [Licensing and commercial boundary](LICENSING.md)
