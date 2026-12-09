@@ -37,6 +37,14 @@ python -m workbenchbridge --config config/config.json call \
 
 Expected result: `east=315000`, `south=128000`, `north=190000`, unit `CNY`, with definition, sources and confidence.
 
+### Windows smoke test
+
+On Windows, one script checks the whole path above (version, seed, server, `/health`, a permitted and a denied query, `verify-audit`), prints a pass/fail table, returns a non-zero exit code on failure, and stops the server it started:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File scripts\quickstart-smoke.ps1
+```
+
 ## Demo identities
 
 | Token | Role | What it can see |
